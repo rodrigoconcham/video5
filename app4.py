@@ -62,3 +62,5 @@ headers = {"Authorization": "Bearer eyJ.ivalid.token"}
 resp = requests.get(f"{BASE_URL}/admin/", headers=headers)
 print("Status:", resp.status_code)
 print("Respuesta:", resp.json())         
+
+
